@@ -1,0 +1,459 @@
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+
+    background-image:
+        linear-gradient(
+            rgba(4, 10, 30, 0.45),
+            rgba(5, 15, 40, 0.75)
+        ),
+        url("../public/night-sky.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.app {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    background: rgba(10, 25, 55, 0.35);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+    padding: 25px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 45px;
+    font-weight: 700;
+
+    text-shadow:
+        0 0 15px rgba(120, 190, 255, 0.5);
+}
+
+
+/* =========================================
+   SEARCH SECTION
+========================================= */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 40px;
+    padding: 0 20px;
+    gap: 15px;
+}
+
+.search-container input {
+    width: 350px;
+    padding: 17px 20px;
+
+    font-size: 20px;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.search-container input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-container input:focus {
+    border-color: #7dd3fc;
+
+    box-shadow:
+        0 0 15px rgba(56, 189, 248, 0.3);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+    padding: 17px 30px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    border: none;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #38bdf8,
+        #2563eb
+    );
+
+    color: white;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(56, 189, 248, 0.35);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================
+   WEATHER SECTION
+========================================= */
+
+.weather-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 45px;
+    padding: 0 20px;
+}
+
+
+/* =========================================
+   WEATHER CARD
+========================================= */
+
+.weather-card {
+    width: 400px;
+    max-width: 100%;
+
+    padding: 35px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.3);
+
+    transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
+}
+
+.weather-card h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+
+    color: white;
+}
+
+.weather-card h1 {
+    font-size: 38px;
+    margin: 15px 0;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 15px rgba(125, 211, 252, 0.3);
+}
+
+.weather-card p {
+    font-size: 20px;
+    margin: 15px;
+
+    color: rgba(255, 255, 255, 0.9);
+}
+
+
+/* =========================================
+   FORECAST SECTION
+========================================= */
+
+.forecast-container {
+    display: flex;
+    gap: 20px;
+
+    flex-wrap: wrap;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.forecast-card {
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    padding: 25px;
+
+    width: 250px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-7px);
+}
+
+.forecast-card h3 {
+    color: #7dd3fc;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   RAIN ALERT
+========================================= */
+
+.rain-alert {
+    width: 400px;
+    max-width: 90%;
+
+    margin: 30px auto;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.rain-alert h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   USER FORM
+========================================= */
+
+.user-form {
+    width: 400px;
+    max-width: 90%;
+
+    margin: 40px auto;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.user-form input {
+    width: 90%;
+
+    padding: 14px;
+    margin: 12px;
+
+    color: white;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.user-form input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.user-form input:focus {
+    border-color: #7dd3fc;
+}
+
+.user-form button {
+    width: 90%;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .search-container {
+        flex-direction: column;
+        margin-top: 30px;
+    }
+
+    .search-container input {
+        width: 100%;
+        max-width: 350px;
+        font-size: 18px;
+    }
+
+    .search-container button {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+    }
+
+    .weather-card {
+        padding: 25px;
+    }
+
+    .weather-card h2 {
+        font-size: 28px;
+    }
+
+    .weather-card h1 {
+        font-size: 30px;
+    }
+
+    .weather-card p {
+        font-size: 18px;
+    }
+
+    .forecast-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    body {
+        background-attachment: scroll;
+    }
+}
+/* Animated Stars */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 20%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 80% 60%, white, transparent),
+        radial-gradient(1px 1px at 10% 70%, white, transparent),
+        radial-gradient(2px 2px at 60% 90%, white, transparent);
+
+    background-size: 300px 300px;
+
+    animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 0.9;
+    }
+}
+.app {
+    min-height: 100vh;
+    padding-bottom: 40px;
+
+    position: relative;
+    z-index: 1;
+}

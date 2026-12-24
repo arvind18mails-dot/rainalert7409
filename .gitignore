@@ -1,0 +1,36 @@
+# Python
+venv/
+venv314/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+**/node_modules/
+build/
+**/build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Personal data
+users.json
+sent_alerts.json
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+
+# Windows shortcuts
+*.lnk
+
+/* .pptx
+/package.json
+/package-lock.json
+/RainAlertSystem/
+
+/*.pptx
